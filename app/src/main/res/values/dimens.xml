@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="spacing_s">8dp</dimen>
+    <dimen name="spacing_m">16dp</dimen>
+
+    <dimen name="card_radius">16dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+
+    <dimen name="grid_item_image_height">100dp</dimen>
+    <dimen name="detail_image_height">240dp</dimen>
+
+    <dimen name="text_item_title">16sp</dimen>
+    <dimen name="text_detail_title">24sp</dimen>
+    <dimen name="text_detail_body">16sp</dimen>
+</resources>

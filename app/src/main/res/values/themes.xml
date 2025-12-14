@@ -1,0 +1,53 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Pikmin" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.Pikmin" parent="Base.Theme.Pikmin" />
+
+    <!-- Text appearances -->
+    <style name="TextAppearance.Pikmin.ItemTitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textSize">@dimen/text_item_title</item>
+    </style>
+
+    <style name="TextAppearance.Pikmin.DetailTitle" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textSize">@dimen/text_detail_title</item>
+    </style>
+
+    <style name="TextAppearance.Pikmin.DetailBody" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textSize">@dimen/text_detail_body</item>
+    </style>
+
+    <!-- Estilo de las card -->
+    <style name="Widget.Pikmin.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">@dimen/card_radius</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+        <item name="cardUseCompatPadding">true</item>
+    </style>
+
+    <!-- Estilo de las imagenes-->
+    <style name="Widget.Pikmin.ItemImage">
+        <item name="android:scaleType">centerInside</item>
+    </style>
+
+    <style name="Widget.Pikmin.DetailImage">
+        <item name="android:scaleType">centerInside</item>
+    </style>
+
+    <style name="Widget.Pikmin.Toolbar" parent="Widget.Material3.Toolbar">
+
+    </style>
+    <style name="Widget.Pikmin" parent=""/>
+
+
+    <style name="Theme.Pikmin.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/pikmin_primary</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="windowSplashScreenAnimationDuration">200</item>
+        <item name="postSplashScreenTheme">@style/Theme.Pikmin</item>
+    </style>
+
+
+</resources>

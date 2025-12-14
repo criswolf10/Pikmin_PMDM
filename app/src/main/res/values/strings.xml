@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">Pikmin</string>
+    <string name="pikmin_image_desc">Imagen del Pikmin</string>
+    <string name="detail_title">Detalle Pikmin</string>
+    <string name="toast_selected">Se ha seleccionado el Pikmin %1$s</string>
+    <string name="title_pikmin">Pikmin</string>
+    <string name="snackbar_welcome">¡Bienvenidos al mundo Pikmin!</string>
+
+    <!-- Nombres de Pikmin -->
+    <string name="pikmin_rojo">Pikmin Rojo</string>
+    <string name="pikmin_azul">Pikmin Azul</string>
+    <string name="pikmin_amarillo">Pikmin Amarillo</string>
+    <string name="pikmin_morado">Pikmin Morado</string>
+    <string name="pikmin_blanco">Pikmin Blanco</string>
+    <string name="pikmin_roca">Pikmin Roca</string>
+    <string name="pikmin_alado">Pikmin Alado</string>
+    <string name="pikmin_hielo">Pikmin Hielo</string>
+    <string name="pikmin_brilante">Pikmin Brillante</string>
+
+    <!-- Descripciones -->
+    <string name="desc_rojo">Resistente al fuego</string>
+    <string name="desc_azul">Puede nadar</string>
+    <string name="desc_amarillo">Llega más alto</string>
+    <string name="desc_morado">Fuerza extra</string>
+    <string name="desc_blanco">Rápido y pequeño</string>
+    <string name="desc_roca">Muy resistente</string>
+    <string name="desc_alado">Puede volar</string>
+    <string name="desc_hielo">Congela</string>
+    <string name="desc_brilante">Brilla</string>
+
+    <string name="menu_about">Acerca de...</string>
+    <string name="menu_settings">Ajustes</string>
+    <string name="about_title">Acerca de</string>
+    <string name="about_text">Aplicación desarrollada por %1$s. Versión 1.0.</string>
+
+    <string name="author_name">Cristian Lobo Jiménez</string>
+
+    <string name="settings_language">Idioma</string>
+    <string name="settings_theme">Tema</string>
+    <string-array name="language_options">
+        <item>Español</item>
+        <item>English</item>
+    </string-array>
+    <string-array name="theme_options">
+        <item>Claro</item>
+        <item>Oscuro</item>
+    </string-array>
+
+
+
+</resources>
